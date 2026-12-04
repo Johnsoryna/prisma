@@ -1,19 +1,19 @@
-# Risks and Planning
+# Risiken und Planung
 
-## Project Description
+## Projektbeschreibung
 
 - **Problem:**
-- **Target group:**
-- **Solution:**
-- **Team roles:**
-- **What the prototype must prove:**
+- **Zielgruppe:**
+- **Lösung:**
+- **Rollen im Team:**
+- **Was der Prototyp beweisen soll:**
 
-## Risk Table
+## Risikotabelle
 
-| Risk | Likelihood | Impact | Mitigation |
-|------|------------|--------|------------|
-|      |            |        |            |
+| Risiko | Wahrscheinlichkeit | Auswirkung | Massnahme |
+|--------|--------------------|------------|-----------|
+|        |                    |            |           |
 
-## Prioritization and Mitigation
+## Priorisierung und Massnahmen
 
-## Critical Implementation Points
+## Kritische Umsetzungspunkte
