@@ -1,0 +1,6 @@
+# IntelliJ
+.idea/
+out/
+
+# macOS
+.DS_Store
