@@ -27,7 +27,12 @@ und reviewt die Pull Requests, die diesen Bereich betreffen.
   E-Mail-Adresse). Vor dem ersten Commit prüfen: `git config user.name` und
   `git config user.email`.
 - Niemand committet direkt auf `main`. Gearbeitet wird auf kurzlebigen Branches:
-  `feature/<thema>` für Features und Dokumentation, `bugfix/<thema>` für Fehlerbehebungen.
+  - `feature/<thema>` für neue Funktionen
+  - `bugfix/<thema>` für Fehlerbehebungen
+  - `docs/<thema>` für Dokumentation
+  - `renovate/…` nur für automatische Abhängigkeits-Updates durch Renovate
+- Das Thema im Branch-Namen ist englisch und besteht nur aus Kleinbuchstaben, Ziffern
+  und Bindestrichen, zum Beispiel `feature/risk-table`.
 - Änderungen kommen nur über einen Pull Request auf `main`, den mindestens ein anderes
   Teammitglied reviewt und genehmigt hat. Niemand genehmigt den eigenen Pull Request.
 - Pull Requests werden mit einem Merge-Commit gemergt. Squash- und Rebase-Merges sind
@@ -60,11 +65,18 @@ Bereits aktiv auf `main`:
 - Nur Merge-Commits erlaubt, Squash- und Rebase-Merges sind abgeschaltet.
 - Force-Pushes und das Löschen des Branches sind gesperrt.
 
+Bereits aktiv für alle Branches:
+
+- Ein Ruleset erlaubt nur neue Branches, die mit `feature/`, `bugfix/`, `docs/` oder
+  `renovate/` beginnen. Andere Branch-Namen lehnt GitHub beim Push ab.
+
 Geplant für Aufgabe 12 (verantwortlich: Milo):
 
 - **CI mit GitHub Actions** bei jedem Pull Request: Backend-Tests mit pytest und
   Linting mit Ruff, Frontend-Build und Linting.
 - Der CI-Job wird zum **Pflicht-Check** (Required Status Check). Ein Pull Request mit
   fehlgeschlagenem Check kann nicht gemergt werden.
+- **Branch-Namen-Check** in der CI: Nach dem Präfix sind nur Kleinbuchstaben, Ziffern
+  und Bindestriche erlaubt. `renovate/` ist davon ausgenommen.
 - **Pre-Commit-Hook**, der vor jedem Commit lokal Ruff ausführt. Er lässt sich mit
   `--no-verify` umgehen und ergänzt die CI deshalb nur, ersetzt sie aber nicht.

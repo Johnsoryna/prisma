@@ -38,7 +38,9 @@ checks. The checks that actually protect `main` are described under Guardrails i
 ## Rules
 
 - Follow the Git workflow in `docs/arbeitsweise.md`. Never commit or push to `main`.
-  Work on a `feature/<topic>` or `bugfix/<topic>` branch.
+- Work on a `feature/<topic>`, `bugfix/<topic>` or `docs/<topic>` branch. The topic is
+  English and uses only lowercase letters, digits and hyphens, e.g. `feature/risk-table`.
+  `renovate/` branches are reserved for Renovate.
 - Keep each change small and focused on a single issue.
 - Add or update tests for every change in behaviour. Python tests use pytest.
 - Python code must pass Ruff.
