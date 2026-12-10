@@ -47,13 +47,6 @@
 
 ## Risikotabelle
 
-Grundlage sind die Risiken aus dem Design Sprint (Miro-Board, Abschnitt «Risks»)
-und die geplante Architektur: Python-Backend, das Artikel über GDELT findet, die
-Texte beschafft und mit einem Sprachmodell (LLM) zu einem Artikel mit
-Quellenangaben zusammenfasst, und ein React-Frontend, das den Flow aus dem
-Figma-Prototyp zeigt. Als Testfall dient das Beispielereignis aus dem Pitch:
-*Bahnausbau Lausanne–Genf: Wer bezahlt die Mehrkosten?*
-
 Skala für Wahrscheinlichkeit und Auswirkung: niedrig, mittel, hoch.
 
 | Nr. | Risiko | Wahrscheinlichkeit | Auswirkung | Massnahme |
