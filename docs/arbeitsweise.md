@@ -69,6 +69,9 @@ Bereits aktiv für alle Branches:
 
 - Ein Ruleset erlaubt nur neue Branches, die mit `feature/`, `bugfix/`, `docs/` oder
   `renovate/` beginnen. Andere Branch-Namen lehnt GitHub beim Push ab.
+- **Branch-Namen-Check** in der CI (`.github/workflows/branch-name.yml`): Bei jedem
+  Pull Request auf `main` dürfen nach dem Präfix nur Kleinbuchstaben, Ziffern und
+  Bindestriche folgen. `renovate/` ist davon ausgenommen.
 
 Geplant für Aufgabe 12 (verantwortlich: Milo):
 
@@ -76,7 +79,5 @@ Geplant für Aufgabe 12 (verantwortlich: Milo):
   Linting mit Ruff, Frontend-Build und Linting.
 - Der CI-Job wird zum **Pflicht-Check** (Required Status Check). Ein Pull Request mit
   fehlgeschlagenem Check kann nicht gemergt werden.
-- **Branch-Namen-Check** in der CI: Nach dem Präfix sind nur Kleinbuchstaben, Ziffern
-  und Bindestriche erlaubt. `renovate/` ist davon ausgenommen.
 - **Pre-Commit-Hook**, der vor jedem Commit lokal Ruff ausführt. Er lässt sich mit
   `--no-verify` umgehen und ergänzt die CI deshalb nur, ersetzt sie aber nicht.
