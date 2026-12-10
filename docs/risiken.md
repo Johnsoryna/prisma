@@ -45,6 +45,13 @@
   zwischen einer neutral zusammengefassten Meldung und einer quellentransparenten
   Mehrperspektiven-Ansicht tatsächlich verstehen.
 
+- **Beispielereignis:**
+  Als Testfall für den ganzen PoC dient das Ereignis aus unserem Pitch:
+  *Bahnausbau Lausanne–Genf: Wer bezahlt die Mehrkosten?* Die Quellen sind sich
+  dort uneinig: Ein Teil sagt, der Bund müsse die Mehrkosten übernehmen, ein
+  anderer Teil, die Kantone Waadt und Genf sollen sich beteiligen. Wenn in diesem
+  Dokument vom «Beispielereignis» die Rede ist, ist dieses Ereignis gemeint.
+
 ## Risikotabelle
 
 Skala für Wahrscheinlichkeit und Auswirkung: niedrig, mittel, hoch.
@@ -67,7 +74,9 @@ Skala für Wahrscheinlichkeit und Auswirkung: niedrig, mittel, hoch.
 ## Priorisierung und Massnahmen
 
 Zuerst kommen die Risiken mit hoher Wahrscheinlichkeit **und** hoher Auswirkung,
-danach die mit einer hohen und einer mittleren Bewertung.
+danach die mit einer hohen und einer mittleren Bewertung. Eine Ausnahme ist R12:
+Es ist mittel/hoch bewertet, steht aber auf Platz 4, weil der Design Sprint es
+schon teilweise geprüft hat (3 von 3 Testpersonen haben den Testauftrag gelöst).
 
 | Priorität | Risiken | Begründung |
 | --------- | ------- | ---------- |
@@ -99,7 +108,8 @@ Diese drei Punkte muss der Prototyp in Aufgabe 12 echt zeigen, nicht als Mockup:
 3. **Durchgehender Datenfluss bis in die App (R5, R11).** Das React-Frontend holt
    das Ergebnis über die Backend-API und zeigt den getesteten Flow mit echten Daten:
    Feed → Ereignis → Quellen-Popup mit Originalzitat → Perspektiven-Vergleich
-   DE/FR/IT.
+   nach Sprachregion. Mindestens 2 Sprachregionen wie in Punkt 1 und R3, Ziel
+   sind alle drei (DE/FR/IT).
 
 Bewusst **nicht** Teil des PoC, weil sie kein Kernrisiko sind: Login und Konto,
 Push-Benachrichtigungen, Premium-Abo, Personalisierung, automatisches Erkennen
