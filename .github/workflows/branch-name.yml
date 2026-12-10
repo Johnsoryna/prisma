@@ -1,0 +1,27 @@
+name: Branch name
+
+on:
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check branch name
+        env:
+          BRANCH: ${{ github.head_ref }}
+        run: |
+          if [[ "$BRANCH" == renovate/* ]]; then
+            echo "Renovate branch, skipping check"
+            exit 0
+          fi
+
+          if [[ "$BRANCH" =~ ^(feature|bugfix|docs)/[a-z0-9-]+$ ]]; then
+            echo "Branch name $BRANCH is valid"
+          else
+            echo "Branch name $BRANCH is invalid"
+            echo "Use feature/, bugfix/ or docs/ followed by lowercase letters, digits and hyphens, e.g. feature/risk-table"
+            exit 1
+          fi
