@@ -1,0 +1,78 @@
+{
+  "id": "bahnausbau-lausanne-genf",
+  "title": "Bahnausbau Lausanne–Genf: Wer bezahlt die Mehrkosten?",
+  "generated_at": "2026-12-18T09:00:00Z",
+  "sources": [
+    {
+      "id": "s1",
+      "outlet": "Example Source DE",
+      "title": "Bahnausbau am Genfersee wird teurer",
+      "url": "https://example.org/de/bahnausbau-genfersee",
+      "language": "de",
+      "published_at": "2026-12-01"
+    },
+    {
+      "id": "s2",
+      "outlet": "Example Source FR",
+      "title": "Ligne Lausanne–Genève : qui paiera les surcoûts ?",
+      "url": "https://example.org/fr/ligne-lausanne-geneve",
+      "language": "fr",
+      "published_at": "2026-12-02"
+    },
+    {
+      "id": "s3",
+      "outlet": "Example Source IT",
+      "title": "Ferrovia Losanna–Ginevra, costi in aumento",
+      "url": "https://example.org/it/ferrovia-losanna-ginevra",
+      "language": "it",
+      "published_at": "2026-12-03"
+    }
+  ],
+  "perspectives": [
+    {
+      "id": "p1",
+      "label": "Der Bund soll die Mehrkosten tragen"
+    },
+    {
+      "id": "p2",
+      "label": "Die Kantone Waadt und Genf sollen sich beteiligen"
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Der Ausbau der Bahnstrecke zwischen Lausanne und Genf wird teurer als geplant.",
+      "source_id": "s1",
+      "quote": "Die Mehrkosten für den Ausbau zwischen Lausanne und Genf fallen deutlich höher aus als ursprünglich geplant.",
+      "quote_translation": null,
+      "perspective_id": null
+    },
+    {
+      "text": "Zudem dauern die Arbeiten länger als vorgesehen.",
+      "source_id": "s2",
+      "quote": "Les travaux sur la ligne entre Lausanne et Genève prendront plus de temps que prévu.",
+      "quote_translation": "Die Arbeiten auf der Strecke zwischen Lausanne und Genf werden länger dauern als vorgesehen.",
+      "perspective_id": null
+    },
+    {
+      "text": "Ein Teil der Berichte sieht den Bund in der Pflicht, die Mehrkosten zu übernehmen.",
+      "source_id": "s1",
+      "quote": "Für den Bahnausbau ist der Bund zuständig, also muss er auch die Mehrkosten tragen.",
+      "quote_translation": null,
+      "perspective_id": "p1"
+    },
+    {
+      "text": "Wie bei anderen grossen Bahnprojekten solle der Bund die zusätzlichen Kosten zahlen.",
+      "source_id": "s3",
+      "quote": "La Confederazione dovrebbe assumersi i costi supplementari, come per gli altri grandi progetti ferroviari.",
+      "quote_translation": "Der Bund sollte die zusätzlichen Kosten übernehmen, wie bei den anderen grossen Bahnprojekten.",
+      "perspective_id": "p1"
+    },
+    {
+      "text": "Andere Berichte erwarten, dass sich die Kantone Waadt und Genf an den Mehrkosten beteiligen.",
+      "source_id": "s2",
+      "quote": "Les cantons de Vaud et de Genève devront participer au financement des surcoûts.",
+      "quote_translation": "Die Kantone Waadt und Genf werden sich an der Finanzierung der Mehrkosten beteiligen müssen.",
+      "perspective_id": "p2"
+    }
+  ]
+}

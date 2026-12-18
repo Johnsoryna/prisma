@@ -13,7 +13,9 @@ checks. The checks that actually protect `main` are described under Guardrails i
     implementation points
   - [`docs/arbeitsweise.md`](docs/arbeitsweise.md): team, tasks, Git workflow, AI usage,
     guardrails
-- Read both files before starting a task.
+  - [`docs/prototyp.md`](docs/prototyp.md): frameworks, architecture, folder structure,
+    data format, hosting, LLM provider
+- Read these files before starting a task.
 - If this file, an issue or a prompt contradicts `docs/`, then `docs/` wins. Point out
   the contradiction instead of guessing.
 - If a change affects a documented decision, update the matching file in `docs/` in the
@@ -25,12 +27,16 @@ checks. The checks that actually protect `main` are described under Guardrails i
 ## Project
 
 - Proof of concept for module 245.
-- Backend: Python. Frontend: React. CI: GitHub Actions.
+- Backend: Python with FastAPI. Frontend: Next.js (React). CI: GitHub Actions.
+- Hosting: two Docker containers (Next.js and FastAPI) with Docker Compose on a
+  rented virtual server.
+- The LLM runs only in the precompute step. The app reads stored results from
+  `data/events/` and needs neither internet nor an API key.
 
 ## Language
 
-- Documents required by the assignment (`docs/risiken.md`, `docs/arbeitsweise.md`) are
-  written in German with Swiss Standard German spelling: "ss" instead of "ß", no
+- Documents required by the assignment (`docs/risiken.md`, `docs/arbeitsweise.md`,
+  `docs/prototyp.md`) are written in German with Swiss Standard German spelling: "ss" instead of "ß", no
   Swiss German dialect.
 - Everything else is English: code, comments, commit messages, README and all other
   documents.
