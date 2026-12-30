@@ -5,7 +5,7 @@
 | Bereich  | Entscheid                         | Wichtigster Grund                                                       |
 | -------- | --------------------------------- | ----------------------------------------------------------------------- |
 | Backend  | FastAPI (Python)                  | Pydantic-Modelle legen das Datenformat fest und prüfen die LLM-Antwort |
-| Frontend | Next.js (React)                   | Eigene URLs für Feed und Ereignis, schnelle erste Anzeige durch Server-Rendering |
+| Frontend | Next.js (React) mit TypeScript    | Eigene URLs für Feed und Ereignis, schnelle erste Anzeige durch Server-Rendering |
 | Hosting  | Gemieteter V-Server mit Docker    | Zwei Container (Next.js und FastAPI) mit Docker Compose, Deployment per SSH |
 | LLM      | Anthropic Claude                  | Strukturierte Ausgabe als JSON nach unserem Schema                      |
 

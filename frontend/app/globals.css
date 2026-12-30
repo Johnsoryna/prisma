@@ -1,0 +1,12 @@
+/* Readable base styles only. The visual design follows with #19. */
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+main {
+  max-width: 38rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+}
